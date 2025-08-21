@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="mobile">
+<div class="mockup-phone">
+  <div class="mockup-phone-camera"></div>
+  <div class="mockup-phone-display text-white grid place-content-center">
+    <div class="S-BTN">
+        <input id="input"  type="text" placeholder="ENTER CITY NAME">
+         <button onclick="getWeatherData()">Search</button>
+    </div>
+     <h1 class="degree"> <span id="degrees">45</span>°</h1>
+        <h1 id="place" class="temp">London</h1>
+<i id="color" class="bi bi-cloud-lightning-rain-fill cloud"></i>
+<p id="des">partly cloudy</p>
+<div class="flex">
+<div> <p>lattitude</p> <p id="lat">45.5</p></div>
+<div> <p>longitude</p> <p id="lon">55.5</p></div>
+</div>
+<div class="flex">
+<div> <p>humidity</p> <p id="hum">45.5</p></div>
+<div> <p>pressure</p> <p id="pressure">55.5</p></div>
+</div>
+
+<center>
+    <p class="pop">population</p>
+    <p  id="population" >927632</p>
+</center>
+
+
+</div>
+</div>
+</div>
+
+
+
+   <script src="./app.js"></script> 
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</body>
+</html>
